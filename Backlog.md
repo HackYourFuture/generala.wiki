@@ -1,6 +1,6 @@
 # Epics
 
-* As a player I want to create a game and invite a friend, so that I can play with him.
+* As a player I want to create a game and invite friends, so that I can play with them.
 * As a player I want to throw the dices and see the values, so that I can choose my play.
 * As a player I want to see the score any time, so that I can plan ahead my play.
 * As a player I want to choose my game before the three tries, so that I can make the best play possible.
