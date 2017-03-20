@@ -7,12 +7,12 @@ This project aims to give the alumni of HackYourFuture the opportunity to work i
 
 ## Stakeholders
 
-Product Owners:
-Natan Santolo, @natos
-Erol Suleyman, @erols
+### Product Owners
+* Natan Santolo, @natos
+* Erol Suleyman, @erols
 
-Scrum Master:
-Yahya AL Fayad, @yahya
+### Scrum Master
+* Yahya AL Fayad, @yahya
 
 ## Team
 
